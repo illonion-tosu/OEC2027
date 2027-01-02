@@ -1,3 +1,26 @@
 .overlay {
     background: url("static/background.png");
 }
+
+.mappool-container {
+    position: absolute;
+    top: 148px;
+    display: flex;
+    flex-direction: column;
+}
+
+.mod-container {
+    --row-spacing: 19px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 2rem;
+    row-gap: var(--row-spacing);
+    margin-bottom: var(--row-spacing);
+}
+
+.map-tile {
+    width: 520px;
+    height: 95px;
+}
