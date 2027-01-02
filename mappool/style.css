@@ -21,6 +21,50 @@
 }
 
 .map-tile {
+    position: relative;
     width: 520px;
     height: 95px;
+}
+
+.mod {
+    position: absolute;
+    font-size: 52px;
+    right: 18px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+    paint-order: stroke fill;
+    line-height: 80px;
+}
+
+.nm-mod {
+    background-image: linear-gradient(to bottom, black 0.5%, #5661ec 23%, #a3a7ff 50%, #5661ec 77%, black 99.5%);
+    -webkit-text-stroke: 2px #4c49d6;
+}
+
+.hd-mod {
+    --main-colour: #ffec6e;
+    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
+    -webkit-text-stroke: 2px #d4b15c;
+}
+
+.hr-mod {
+    --main-colour: #ff6e6e;
+    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
+    -webkit-text-stroke: 2px #d45c5c;
+}
+
+.dt-mod {
+    --main-colour: #b26eff;
+    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
+    -webkit-text-stroke: 2px #9a5cd4;
+}
+
+.tb-mod {
+    --main-colour: #6effc0;
+    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
+    -webkit-text-stroke: 2px #31a289;
 }
