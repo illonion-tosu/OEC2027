@@ -2,6 +2,7 @@
     background: url("static/background.png");
 }
 
+/* Mappool Container */
 .mappool-container {
     position: absolute;
     top: 160px;
@@ -9,6 +10,7 @@
     flex-direction: column;
 }
 
+/* Mod Container */
 .mod-container {
     --row-spacing: 19px;
 
@@ -20,51 +22,51 @@
     margin-bottom: var(--row-spacing);
 }
 
+/* Map Tile*/
 .map-tile {
     position: relative;
     width: 520px;
     height: 95px;
 }
 
-.mod {
+/* Map Tile main content */
+.map-tile-main-content {
+    --margin: 1px;
+
     position: absolute;
-    font-size: 52px;
+    left: var(--margin);
+    top: var(--margin);
+    width: calc(100% - var(--margin) * 2);
+    height: calc(80px - var(--margin) * 2);
+}
+
+/* Mod */
+.mod {
+    --main-colour: white;
+    --stroke-colour: grey;
+
+    position: absolute;
+    top: 0;
     right: 18px;
-    font-family: "Inter", sans-serif;
-    font-weight: 800;
+
+    font: 800 52px/78px "Inter", sans-serif;
+
+    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41% 59%, black 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-    display: inline-block;
+
+    -webkit-text-stroke: 2px var(--stroke-colour);
     paint-order: stroke fill;
-    line-height: 80px;
 }
 
+/* Coloured Mods */
 .nm-mod {
     background-image: linear-gradient(to bottom, black 0.5%, #5661ec 23%, #a3a7ff 50%, #5661ec 77%, black 99.5%);
     -webkit-text-stroke: 2px #4c49d6;
 }
 
-.hd-mod {
-    --main-colour: #ffec6e;
-    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
-    -webkit-text-stroke: 2px #d4b15c;
-}
-
-.hr-mod {
-    --main-colour: #ff6e6e;
-    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
-    -webkit-text-stroke: 2px #d45c5c;
-}
-
-.dt-mod {
-    --main-colour: #b26eff;
-    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
-    -webkit-text-stroke: 2px #9a5cd4;
-}
-
-.tb-mod {
-    --main-colour: #6effc0;
-    background-image: linear-gradient(to bottom, black 0%, var(--main-colour) 41%, var(--main-colour) 59%, black 100%);
-    -webkit-text-stroke: 2px #31a289;
-}
+.hd-mod { --main-colour: #ffec6e; --stroke-colour: #d4b15c; }
+.hr-mod { --main-colour: #ff6e6e; --stroke-colour: #d45c5c; }
+.dt-mod { --main-colour: #b26eff; --stroke-colour: #9a5cd4; }
+.tb-mod { --main-colour: #6effc0; --stroke-colour: #31a289; }
