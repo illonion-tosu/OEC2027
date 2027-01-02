@@ -1,0 +1,19 @@
+/* Avatars */
+.avatar {
+    position: absolute;
+    background-image: url("https://a.ppy.sh/18441629");
+    background-size: cover;
+    background-position: center;
+    top: 894px;
+    width: 96px;
+    height: 135px;
+    border: 2px solid white;
+}
+
+.avatar-left {
+    left: var(--avatar-x);
+}
+
+.avatar-right {
+    right: var(--avatar-x);
+}

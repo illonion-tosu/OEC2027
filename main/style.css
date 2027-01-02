@@ -3,7 +3,6 @@
     --avatar-x: 228px;
     --country-ranking-x: 345px;
     --score-difference-bar-x: 50%;
-    --greenscreen-colour: #0F0;
 }
 
 .overlay {
@@ -30,7 +29,6 @@
     top: 169px;
     width: var(--width);
     height: var(--height);
-    background-color: var(--greenscreen-colour);
     z-index: 2;
 }
 
@@ -48,7 +46,6 @@
     top: 846px;
     width: 240px;
     height: 215px;
-    background-color: var(--greenscreen-colour);
     border: 5.36px solid white;
 }
 
@@ -58,26 +55,6 @@
 
 .camera-right {
     right: var(--camera-x);
-}
-
-/* Avatars */
-.avatar {
-    position: absolute;
-    background-image: url("https://a.ppy.sh/18441629");
-    background-size: cover;
-    background-position: center;
-    top: 894px;
-    width: 96px;
-    height: 135px;
-    border: 2px solid white;
-}
-
-.avatar-left {
-    left: var(--avatar-x);
-}
-
-.avatar-right {
-    right: var(--avatar-x);
 }
 
 /* Country Ranking */
