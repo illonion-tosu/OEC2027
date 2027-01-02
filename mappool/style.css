@@ -40,6 +40,59 @@
     height: calc(80px - var(--margin) * 2);
 }
 
+/* Map Tile Background */
+.map-tile-background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: center / cover no-repeat url("https://assets.ppy.sh/beatmaps/2237410/covers/cover.jpg");
+}
+
+/* Map Tile Overlay */
+.map-tile-overlay {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 70%;
+    height: 100%;
+    background-image: linear-gradient(to left, rgb(0 0 0 / 100%) 0%, rgb(0 0 0 / 70%) 50%, rgb(0 0 0 / 0%) 100%);
+}
+
+/* Map Tile Metadata */
+.map-tile-metadata {
+    position: absolute;
+    left: 5px;
+    color: white;
+    paint-order: stroke fill;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    -webkit-text-stroke-color: black;
+    width: 360px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.map-tile-title {
+    top: -3px;
+    font-size: 37px;
+    -webkit-text-stroke-width: 5px;
+}
+
+.map-tile-version {
+    top: 38px;
+    font-size: 15px;
+    -webkit-text-stroke-width: 2.5px;
+}
+
+.map-tile-artist {
+    bottom: 0px;
+    font-size: 20px;
+    -webkit-text-stroke-width: 3px;
+}
+
 /* Mod */
 .mod {
     --main-colour: white;
